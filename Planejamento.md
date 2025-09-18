@@ -19,25 +19,29 @@
 | D11 | Gravação do Vídeo (3–5 min) | cortes do Alice + narração | Documentação Thiago |
 | D12 | Revisão final | checagem edital, tempo 3:00, links, changelog | Thiago e Lorenzo |
 
-## Cronograma (Mermaid)
+### Cronograma (texto)
 
-```mermaid
-gantt
-  title Cronograma - A Passagem Verde (12 dias)
-  dateFormat  YYYY-MM-DD
-  axisFormat  %d/%m/%Y
-
-  section Roteiro
-  Storyboard textual           :done,  r1, 2025-09-18, 2d
-  Thumbnails 1-4               :active,r2, 2025-09-20, 1d
-
-  section Alice
-  Preparacao e assets          :a1, 2025-09-21, 1d
-  Cenas 1-6                    :a2, 2025-09-22, 2d
-  Nucleo 7-8                   :a3, 2025-09-24, 1d
-  Cenas 9-10 e polimento       :a4, 2025-09-25, 1d
-
-  section Documentacao
-  UML e Wiki                   :d1, 2025-09-26, 1d
-  Video                        :d2, 2025-09-27, 1d
-  Revisao final                :d3, 2025-09-28, 1d
+- [ ] **D1 — 18/09** · Estrutura do repositório e Wiki  
+      _Criar páginas, README, pastas `docs/images`, `alice`, `uml`_ — **Thiago**
+- [ ] **D2 — 19/09** · Storyboard textual fechado  
+      _Revisar falas (6–8 palavras) e tempos_ — **Thiago, Lorenzo**
+- [ ] **D3 — 20/09** · Thumbnails cenas 1–4  
+      _Quadros simples com setas; salvar em `docs/images/`_ — **Lorenzo**
+- [ ] **D4 — 21/09** · Modelos no Alice  
+      _Estrada, veículos, 1 animal, passarela, cerca, semáforo_ — **Thiago**
+- [ ] **D5 — 22/09** · Cenas 1–3 no Alice  
+      _Câmera + falas; maquete; sensor básico_ — **Lorenzo**
+- [ ] **D6 — 23/09** · Cenas 4–6 no Alice  
+      _Teste do sensor; conflito; guiar à passarela_ — **Lorenzo**
+- [ ] **D7 — 24/09** · Núcleo 7–8  
+      _Travessia + verde volta (paralelismo)_ — **Thiago & UI**
+- [ ] **D8 — 25/09** · Cenas 9–10 + polimento  
+      _Placar/contador e tela final_ — **Thiago (UI/Placar)**
+- [ ] **D9 — 26/09** · Acessibilidade  
+      _Legendas, volume, contraste, sem picos_ — **Thiago**
+- [ ] **D10 — 27/09** · UML + Wiki  
+      _Páginas “Design OO (UML)” e “Implementação no Alice”_ — **Thiago**
+- [ ] **D11 — 28/09** · Vídeo (3–5 min)  
+      _Cortes do Alice + narração_ — **Thiago**
+- [ ] **D12 — 29/09** · Revisão final  
+      _Checar edital, tempo 3:00, links, changelog_ — **Thiago & Lorenzo**
