@@ -1,5 +1,3 @@
-# Design OO (UML)
-
 > **Conceitos exigidos:** Encapsulamento • Herança • Polimorfismo • Modularização • Concorrência • Persistência de Estado
 
 ## Classes e membros (resumo)
