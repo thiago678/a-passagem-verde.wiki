@@ -5,7 +5,7 @@
 | # | Tempo | Objetivo narrativo | Ação & Diálogo (curto) | Cenário/FX | Thumb |
 |---|---:|---|---|---|---|
 | 1 | 16s | Abertura + rastros | **Ana:** “Os bichos atravessam?” **Bia:** “Vamos checar.” | Rodovia + mata; placa do parque | <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/605744f4-89a5-4d22-be47-4557393d12e5" /> |
-| 2 | 16s | Problema + meta | **Bia:** “Rodovia corta rotas. Meta: travessias seguras.” | Carros rápidos; buzina distante | 
+| 2 | 16s | Problema + meta | **Bia:** “Rodovia corta rotas. Meta: travessias seguras.” | Carros rápidos; buzina distante |
 <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/f8d7aa32-e910-4e45-ae8f-a28401d9c41f" /> |
 | 3 | 20s | Ideia + maquete | **Kadu:** “SinalBicho!” **Bia:** “Ecoduto + cercas-guia.” | Bancada e maquete verde | <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/4ea24a76-5f8d-4c5c-ade2-89ff3fbe9e88" />|
 | 4 | 12s | Teste rápido | Passarinho ativa sensor; **Bia:** “Ajustar sensibilidade.” | Fim de tarde; UI de calibração | <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/1d43f476-38b8-4b93-8061-f1bf25cd38d8" /> |
