@@ -21,27 +21,27 @@
 
 ### Cronograma (texto)
 
-- [ ] **D1 — 18/09** · Estrutura do repositório e Wiki  
+- [ ] **D1 — 16/09** · Estrutura do repositório e Wiki  
       _Criar páginas, README, pastas `docs/images`, `alice`, `uml`_ — **Thiago**
-- [ ] **D2 — 19/09** · Storyboard textual fechado  
+- [ ] **D2 — 17/09** · Storyboard textual fechado  
       _Revisar falas (6–8 palavras) e tempos_ — **Thiago, Lorenzo**
-- [ ] **D3 — 20/09** · Thumbnails cenas 1–4  
+- [ ] **D3 — 18/09** · Thumbnails cenas 1–4  
       _Quadros simples com setas; salvar em `docs/images/`_ — **Lorenzo**
-- [ ] **D4 — 21/09** · Modelos no Alice  
+- [ ] **D4 — 19/09** · Modelos no Alice  
       _Estrada, veículos, 1 animal, passarela, cerca, semáforo_ — **Thiago**
-- [ ] **D5 — 22/09** · Cenas 1–3 no Alice  
+- [ ] **D5 — 20/09** · Cenas 1–3 no Alice  
       _Câmera + falas; maquete; sensor básico_ — **Lorenzo**
-- [ ] **D6 — 23/09** · Cenas 4–6 no Alice  
+- [ ] **D6 — 21/09** · Cenas 4–6 no Alice  
       _Teste do sensor; conflito; guiar à passarela_ — **Lorenzo**
-- [ ] **D7 — 24/09** · Núcleo 7–8  
+- [ ] **D7 — 22/09** · Núcleo 7–8  
       _Travessia + verde volta (paralelismo)_ — **Thiago & UI**
-- [ ] **D8 — 25/09** · Cenas 9–10 + polimento  
+- [ ] **D8 — 23/09** · Cenas 9–10 + polimento  
       _Placar/contador e tela final_ — **Thiago (UI/Placar)**
-- [ ] **D9 — 26/09** · Acessibilidade  
+- [ ] **D9 — 24/09** · Acessibilidade  
       _Legendas, volume, contraste, sem picos_ — **Thiago**
-- [ ] **D10 — 27/09** · UML + Wiki  
+- [ ] **D10 — 25/09** · UML + Wiki  
       _Páginas “Design OO (UML)” e “Implementação no Alice”_ — **Thiago**
-- [ ] **D11 — 28/09** · Vídeo (3–5 min)  
+- [ ] **D11 — 26/09** · Vídeo (3–5 min)  
       _Cortes do Alice + narração_ — **Thiago**
-- [ ] **D12 — 29/09** · Revisão final  
+- [ ] **D12 — 27/09** · Revisão final  
       _Checar edital, tempo 3:00, links, changelog_ — **Thiago & Lorenzo**
