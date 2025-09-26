@@ -8,7 +8,7 @@
 |---|---|---|---|
 | D1 | Estrutura do repo e Wiki | criar páginas, README, pastas `docs/images`, `alice`, `uml` | Thiago |
 | D2 | Storyboard textual fechado | revisar falas (6–8 palavras), tempos por cena | Roteiro Thiago e Lorenzo |
-| D3 | Thumbnails Cenas 1–4 | quadros simples com setas; salvar em `docs/images/` | Arte Lorenzo |
+| D3 | Thumbnails Cenas 1–4 | quadros simples; salvar em `imagens` | Arte Lorenzo |
 | D4 | Modelos no Alice | importar estrada, veículos, 1 animal, passarela, cerca, semáforo | Alice (personagens) Thiago |
 | D5 | Cena 1–3 no Alice | câmera+fala; maquete; sensor básico | Alice (personagens) Lorenzo |
 | D6 | Cena 4–6 no Alice | teste do sensor; conflito; guiar à passarela | Alice (personagens)Lorenzo |
@@ -26,7 +26,7 @@
 - [ ] **D2 — 17/09** · Storyboard textual fechado  
       _Revisar falas (6–8 palavras) e tempos_ — **Thiago, Lorenzo**
 - [ ] **D3 — 18/09** · Thumbnails cenas 1–4  
-      _Quadros simples com setas; salvar em `docs/images/`_ — **Lorenzo**
+      _Quadros simples; salvar em `images`_ — **Lorenzo**
 - [ ] **D4 — 19/09** · Modelos no Alice  
       _Estrada, veículos, 1 animal, passarela, cerca, semáforo_ — **Thiago**
 - [ ] **D5 — 20/09** · Cenas 1–3 no Alice  
