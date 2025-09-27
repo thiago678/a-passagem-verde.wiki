@@ -1,5 +1,7 @@
 # Storyboard — Corte A (3:00)
 
+> **ODS:** Principal **ODS 15 (Vida Terrestre)**; conexões **ODS 9** e **ODS 11**.
+
 > **Formato:** 10 cenas (total **180s**). Falas curtas (6–8 palavras) e ações em *Do together*.
 
 | # | Tempo | Objetivo narrativo | Ação & Diálogo (curto) | Cenário/FX | Thumb |
