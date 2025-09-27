@@ -44,6 +44,6 @@
 - [ ] **D10 — 25/09** · UML + Wiki  
       _Páginas “Design OO (UML)” e “Implementação no Alice”_ — **Thiago**
 - [ ] **D11 — 26/09** · Vídeo (3–5 min)  
-      _Cortes do Alice + narração_ — **Thiago**
+      _Cortes do Alice + narração_ — **Thiago e Lorenzo**
 - [ ] **D12 — 27/09** · Revisão final  
       _Checar edital, tempo 3:00, links, changelog_ — **Thiago & Lorenzo**
