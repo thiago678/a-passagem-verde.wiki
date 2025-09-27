@@ -1,3 +1,5 @@
+> **Alinhamento ODS:** 15 (principal) · 9 e 11 (apoio).
+
 # Planejamento
 
 > **Objetivo desta sprint:** entregar uma animação de **3:00** (Corte A) no Alice + Wiki completa + vídeo explicativo (UML).
