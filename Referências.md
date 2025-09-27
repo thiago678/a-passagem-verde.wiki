@@ -5,7 +5,7 @@
 - **BEZERRA, Eduardo.** *Princípios de análise e projeto de sistemas com UML.* **2. ed.** Rio de Janeiro: Elsevier/Campus, 2015.
 
 ## Bases temáticas (ODS)
-- **Nações Unidas Brasil.** *Objetivos de Desenvolvimento Sustentável (ODS).* Disponível em: <https://brasil.un.org/pt-br/sdgs>. Acesso em: **27 set. 2025**.
+- **Nações Unidas Brasil.** *Objetivos de Desenvolvimento Sustentável (ODS).* Disponível em: <https://brasil.un.org/pt-br/sdgs>. Acesso em: **26 set. 2025**.
 
 ## Corredores de fauna / passarelas (conceitos)
 - **Federal Highway Administration (FHWA).** *Wildlife Crossing Structures Handbook: Design and Evaluation Considerations.* 2011. (Guia clássico sobre passagens de fauna).  
@@ -14,9 +14,9 @@
 > Observação: quando tiverem os **PDFs específicos** usados no trabalho, adicionem os links diretos e a data de acesso.
 
 ## Acessibilidade
-- **W3C.** *Web Content Accessibility Guidelines (WCAG) 2.1.* Disponível em: <https://www.w3.org/TR/WCAG21/>. Acesso em: **27 set. 2025**.  
+- **W3C.** *Web Content Accessibility Guidelines (WCAG) 2.1.* Disponível em: <https://www.w3.org/TR/WCAG21/>. Acesso em: **26 set. 2025**.  
   (Usado como base para contraste, legendas e linguagem clara.)
 
 ## Ferramentas / Alice
-- **Carnegie Mellon University – Alice.** Site oficial e materiais. Disponível em: <https://www.alice.org/>. Acesso em: **27 set. 2025**.
+- **Carnegie Mellon University – Alice.** Site oficial e materiais. Disponível em: <https://www.alice.org/>. Acesso em: **26 set. 2025**.
 
