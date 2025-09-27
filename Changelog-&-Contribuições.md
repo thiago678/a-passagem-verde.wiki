@@ -1,11 +1,5 @@
 # Changelog & Contribuições
 
-> Registro das mudanças do projeto 
-
-## Como usar
-- Sempre que fizer uma alteração (Wiki, Alice, Arte, UML…), adicione **uma linha** na tabela abaixo.
-- Colunas: **Data** · **Área** (onde mexeu) · **Mudança** (1 frase) · **Autor**.
-
 ## Changelog
 | Data       | Área  | Mudança                                        | Autor   |
 |------------|------|--------------------------------------------------|---------|
