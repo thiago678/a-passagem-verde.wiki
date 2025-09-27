@@ -21,7 +21,7 @@
 - Alice (personagens): Thiago  
 - Alice (UI/placar): Lorenzo 
 - Arte & Som: Thiago 
-- Wiki & Vídeo: Lorenzo
+- Wiki & Vídeo: Lorenzo & Thiago
 
 ## Links rápidos
 - [[Storyboard]]
