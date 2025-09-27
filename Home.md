@@ -1,5 +1,15 @@
 # A Passagem Verde
 
+## ODS relacionados
+**Principal:** [ODS 15 – Vida Terrestre](https://brasil.un.org/pt-br/sdgs/15)  
+**Conexões:** [ODS 9 – Indústria, Inovação e Infraestrutura](https://brasil.un.org/pt-br/sdgs/9), [ODS 11 – Cidades e Comunidades Sustentáveis](https://brasil.un.org/pt-br/sdgs/11)
+
+**Por que estes ODS?**
+- **ODS 15:** corredores de fauna (ecoduto + cercas-guia) protegem espécies e conectam habitats.
+- **ODS 9:** projeto de infraestrutura e uso de tecnologia (sensor “SinalBicho” / semáforo).
+- **ODS 11:** segurança viária e planejamento urbano/rodoviário mais sustentável.
+
+
 > **Tema:** Rotas seguras para animais atravessarem rodovias  
 > **ODS:** 15 (Vida Terrestre) — relacionados 9 e 11
 
