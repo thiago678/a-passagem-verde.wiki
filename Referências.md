@@ -7,6 +7,11 @@
 ## Bases temáticas (ODS)
 - **Nações Unidas Brasil.** *Objetivos de Desenvolvimento Sustentável (ODS).* Disponível em: <https://brasil.un.org/pt-br/sdgs>. Acesso em: **26 set. 2025**.
 
+- ODS 15 — Vida Terrestre: <https://brasil.un.org/pt-br/sdgs/15>
+- ODS 9 — Indústria, Inovação e Infraestrutura: <https://brasil.un.org/pt-br/sdgs/9>
+- ODS 11 — Cidades e Comunidades Sustentáveis: <https://brasil.un.org/pt-br/sdgs/11>
+
+
 ## Corredores de fauna / passarelas (conceitos)
 - **Federal Highway Administration (FHWA).** *Wildlife Crossing Structures Handbook: Design and Evaluation Considerations.* 2011. (Guia clássico sobre passagens de fauna).  
 - **IENE – Infra Eco Network Europe.** *Wildlife and Traffic: A European Handbook for Identifying Conflicts and Designing Solutions.* (Manual de referência em mitigação de impactos viários).
