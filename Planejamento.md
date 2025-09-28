@@ -8,7 +8,7 @@
 
 | Dia | Entrega principal | Tarefas | Responsáveis |
 |---|---|---|---|
-| D1 | Estrutura do repo e Wiki | criar páginas, README, pastas `docs/images`, `alice`, `uml` | Thiago |
+| D1 | Estrutura do repo e Wiki | criar páginas, README, `alice`, `uml` | Thiago |
 | D2 | Storyboard textual fechado | revisar falas (6–8 palavras), tempos por cena | Roteiro Thiago e Lorenzo |
 | D3 | Thumbnails Cenas 1–4 | quadros simples; salvar em `imagens` | Arte Lorenzo |
 | D4 | Modelos no Alice | importar estrada, veículos, 1 animal, passarela, cerca, semáforo | Alice (personagens) Thiago |
