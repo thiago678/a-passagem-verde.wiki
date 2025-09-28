@@ -28,7 +28,7 @@
 
 ### SFX — buzinas (Pixabay)
 
-- **[Título exato do SFX #1] — [Autor/Usuário].** Pixabay. **Licença:** Pixabay Content License (uso livre; atribuição não obrigatória; vedada revenda/redistribuição isolada).  
+- **[Título exato do SFX #1] — [Universfield].** Pixabay. **Licença:** Pixabay Content License (uso livre; atribuição não obrigatória; vedada revenda/redistribuição isolada).  
   Disponível em: <[[URL exata do item]](https://pixabay.com/pt/sound-effects/car-horns-153261/)>. **Acesso em:** 26 set. 2025.
 
 
