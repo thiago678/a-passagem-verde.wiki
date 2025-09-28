@@ -30,15 +30,15 @@
 ### SFX — buzinas (Pixabay)
 
 - **[Título exato do SFX #1] — [Autor/Usuário].** Pixabay. **Licença:** Pixabay Content License (uso livre; atribuição não obrigatória; vedada revenda/redistribuição isolada).  
-  Disponível em: <[URL exata do item]>. **Acesso em:** 28 set. 2025.
+  Disponível em: <[[URL exata do item]](https://pixabay.com/pt/sound-effects/search/buzina%20/)>. **Acesso em:** 28 set. 2025.
 
 - **[Título exato do SFX #2] — [Autor/Usuário].** Pixabay. **Licença:** Pixabay Content License.  
   Disponível em: <[URL exata do item]>. **Acesso em:** 28 set. 2025.
 
 ### Trilha/Música
 
-- **[Título da música escolhida] — [Artista].** [Plataforma: YouTube Audio Library / Pixabay Music / Free Music Archive]. **Licença:** [CC BY 4.0 / CC0 / YT Audio Library / outro — conforme a página].  
-  Disponível em: <https://pixabay.com/pt/sound-effects/car-horns-153261/>. **Acesso em:** 26 set. 2025.
+- **[We are the champions remastered 2011] — [Queen].** [Plataforma: YouTube Audio Library / Pixabay Music / Free Music Archive]. **Licença:** [CC BY 4.0 / CC0 / YT Audio Library / outro — conforme a página].  
+  Disponível em: <https://archive.org/details/wearethechampionsremastered2011>. **Acesso em:** 26 set. 2025.
 
 #### Notas de licença rápidas
 - **Pixabay Content License:** uso gratuito (comercial e não comercial), **atribuição opcional**, proibido revender/redistribuir o arquivo isolado.  
