@@ -14,8 +14,8 @@
 | Jaguatirica : Animal | — | `moverPorHabito()`, `reagirAAlerta()` | Ágil, cautelosa |
 | Tatu : Animal | — | `moverPorHabito()`, `reagirAAlerta()` | Faz pausas |
 | Veiculo (base) | `velocidade:int` | `setVelocidade(v)`, `frear()` | Encapsula velocidade |
-| Carro : Veiculo | — | `frear()` | Frenagem curta |
-| Caminhao : Veiculo | — | `frear()` | Frenagem longa (polimor.) |
+| Carro : Veiculo | — | `Andar()` | Frenagem curta |
+| Caminhao : Veiculo | — | `Andar()` | Frenagem longa (polimor.) |
 | SinalBicho | `sensibilidade:float` | `calibrar(s)`, `detectar(animal):bool` | Encapsula sensibilidade |
 | SemaforoFauna | — | `vermelho()`, `amarelo()`, `verde()` | Controla fluxo |
 | PainelContagem | `total:int` | `registrarTravessia()`, `getTotal():int` | Get-only do total |
