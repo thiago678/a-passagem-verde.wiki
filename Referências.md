@@ -25,3 +25,27 @@
 ## Ferramentas / Alice
 - **Carnegie Mellon University – Alice.** Site oficial e materiais. Disponível em: <https://www.alice.org/>. Acesso em: **26 set. 2025**.
 
+## Áudio (SFX e Música)
+
+### SFX — buzinas (Pixabay)
+> Observação: cite **cada arquivo individualmente** (não use a URL de busca).
+> Página de busca usada para selecionar os SFX: <https://pixabay.com/pt/sound-effects/search/buzina/> (não citar como referência do item).
+
+- **[Título exato do SFX #1] — [Autor/Usuário].** Pixabay. **Licença:** Pixabay Content License (uso livre; atribuição não obrigatória; vedada revenda/redistribuição isolada).  
+  Disponível em: <[URL exata do item]>. **Acesso em:** 28 set. 2025.
+
+- **[Título exato do SFX #2] — [Autor/Usuário].** Pixabay. **Licença:** Pixabay Content License.  
+  Disponível em: <[URL exata do item]>. **Acesso em:** 28 set. 2025.
+
+### Trilha/Música
+> **Importante:** A faixa “We Are The Champions (Queen)” é protegida por direitos autorais. Mesmo que exista em páginas do Archive.org, o **uso em vídeo público/trabalho publicado** sem licença pode infringir copyright. **Não usar** essa música no projeto.
+
+- **[Título da música escolhida] — [Artista].** [Plataforma: YouTube Audio Library / Pixabay Music / Free Music Archive]. **Licença:** [CC BY 4.0 / CC0 / YT Audio Library / outro — conforme a página].  
+  Disponível em: <[URL exata do item]>. **Acesso em:** 28 set. 2025.
+
+#### Notas de licença rápidas
+- **Pixabay Content License:** uso gratuito (comercial e não comercial), **atribuição opcional**, proibido revender/redistribuir o arquivo isolado.  
+- **Creative Commons BY (CC BY):** uso livre **com crédito obrigatório**.  
+- **CC0:** domínio público (crédito recomendado).  
+- **YouTube Audio Library:** ver a observação de cada faixa; algumas exigem crédito no vídeo.
+
