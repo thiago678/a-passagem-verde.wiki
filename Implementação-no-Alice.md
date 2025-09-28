@@ -1,6 +1,6 @@
 
 ## Estrutura do projeto
-- **Objetos**: `Ana`, `Kadu`, `EngBia`, `Ze`, `Tamandua`, `Jaguatirica`, `Tatu`, `Carro`, `Caminhao`, `SinalBicho`, `SemaforoFauna`, `Ecoduto`, `CercaGuia`, `PainelContagem`, `Ambiente`.
+- **Objetos**: `Ana`, `Kadu`, `EngBia`, `Ze`, `Vaca`, `Jaguatirica`, `Gato`, `Carro`, `Caminhao`, `SinalBicho`, `SemaforoFauna`, `Ecoduto`, `CercaGuia`, `PainelContagem`, `Ambiente`.
 - **Diretor de cenas**: objeto `DiretorCena` com métodos `Cena01_Abertura()` … `Cena10_Fecho()`.
 - **Singleton** `EstadoParque`: `travessiasDia`, `ativacoes`, `calibracaoAtual`.
 
