@@ -46,4 +46,4 @@
 - [ ] **D11 — 26/09** · Vídeo (1–2 min)  
       _Cortes do Alice + narração_ — **Thiago e Lorenzo**
 - [ ] **D12 — 27/09** · Revisão final  
-      _Checar edital, tempo 1:50, links, changelog_ — **Thiago & Lorenzo**
+      _Checar edital, tempo 1:53, links, changelog_ — **Thiago & Lorenzo**
