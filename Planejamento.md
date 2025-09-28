@@ -2,7 +2,7 @@
 
 # Planejamento
 
-> **Objetivo desta sprint:** entregar uma animação de **3:00** (Corte A) no Alice + Wiki completa + vídeo explicativo (UML).
+> **Objetivo desta sprint:** entregar uma animação de **1:53** (Corte A) no Alice + Wiki completa + vídeo explicativo (UML).
 
 ## Cronograma (D1–D12)
 
