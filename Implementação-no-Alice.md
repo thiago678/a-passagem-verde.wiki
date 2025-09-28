@@ -68,3 +68,13 @@ SemaforoFauna.verde()
 ## Organização de pastas
 - `alice/` (projeto .a3p)  
 - `uml/` (diagramas d proprio git)
+
+## 🧠 Aplicação dos Conceitos de Orientação a Objetos na Animação (Alice)
+
+- **Encapsulamento:** Cada objeto (carro, animal, alienígena) tem seus próprios métodos e atributos, como `andar()`, `mudarCor()` ou `voar()`, controlando suas ações de forma independente.  
+- **Herança:** Todos os carros herdaram o método `andar_carro()` da classe `Automobilismo`, compartilhando o mesmo comportamento.  
+- **Polimorfismo:** O mesmo método (`andar`) foi usado por diferentes objetos, mas com ações diferentes, dependendo do tipo de objeto.  
+- **Modularização:** A animação foi dividida em partes (módulos) com funções específicas, como travessia da ponte ou fala do alienígena, facilitando a organização.  
+- **Concorrência:** Alguns objetos realizaram ações ao mesmo tempo, como carros andando juntos ou animais mudando de cor simultaneamente.  
+- **Persistência de Estado:** As mudanças feitas nos objetos (como cor ou posição) foram mantidas até o final da animação.  
+
