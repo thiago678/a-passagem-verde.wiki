@@ -14,7 +14,7 @@
 | 6 | 12s | Guiando à passarela | Cerca conduz; **Ana:** “Vai dar certo…” | Cerca baixa ao ecoduto | <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/5f2a73da-cb82-4afb-827d-2314ca7863ee" />|
 | 7 | 34s | Clímax: travessia | Semáforo vermelho; **Tami, Juju, Tito** atravessam. | Noite leve; chuva fina | <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/59a855ae-d4cd-4492-9f25-25d332c0f1f6" />|
 | 8 | 10s | Alívio | Verde volta. **Zé:** “Seguros! Fluxo retomado.” | Carros retomam; silêncio breve | <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/3696acb3-e6b2-4403-99e2-7a162f429a7a" /> |
-| 9 | 25s | Resultados + epílogo | Placar: “12 travessias”. **Bia:** “Dados viram proteção.” | Painel/placar; nascer do sol | <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/fd60d645-d62d-4308-a4bc-2157d664e9b3" /> |
+| 9 | 25s | Resultados + epílogo | Zé: “Atravessamos 3 animais” | Painel/placar; nascer do sol | <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/fd60d645-d62d-4308-a4bc-2157d664e9b3" /> |
 |10| 15s | Fecho | Tela final: “Seja parte da passagem.” | Fanfarra curta | <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/d643299d-80ac-42aa-9bdb-e95760b25a17" />|
 
 **Total:** **180s (3:00)**
