@@ -40,6 +40,6 @@
 #### Notas de licença rápidas
 - **Pixabay Content License:** uso gratuito (comercial e não comercial), **atribuição opcional**, proibido revender/redistribuir o arquivo isolado.  
 - **Creative Commons BY (CC BY):** uso livre **com crédito obrigatório**.  
-- **CC0:** domínio público (crédito recomendado).  
+- **CC0:** domínio público.  
 - **YouTube Audio Library:**
 
