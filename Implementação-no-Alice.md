@@ -67,4 +67,4 @@ SemaforoFauna.verde()
 
 ## Organização de pastas
 - `alice/` (projeto .a3p)  
-- `uml/` (diagramas exportados ou o próprio `.md`)
+- `uml/` (diagramas d proprio git)
