@@ -38,7 +38,6 @@
   Disponível em: <[URL exata do item]>. **Acesso em:** 28 set. 2025.
 
 ### Trilha/Música
-> **Importante:** A faixa “We Are The Champions (Queen)” é protegida por direitos autorais. Mesmo que exista em páginas do Archive.org, o **uso em vídeo público/trabalho publicado** sem licença pode infringir copyright. **Não usar** essa música no projeto.
 
 - **[Título da música escolhida] — [Artista].** [Plataforma: YouTube Audio Library / Pixabay Music / Free Music Archive]. **Licença:** [CC BY 4.0 / CC0 / YT Audio Library / outro — conforme a página].  
   Disponível em: <[URL exata do item]>. **Acesso em:** 28 set. 2025.
