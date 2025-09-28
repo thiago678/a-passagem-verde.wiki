@@ -18,15 +18,15 @@ Na beira de uma rodovia, a equipe identifica o risco à fauna e implementa uma *
 
 | # | Início–Fim | Ações/Conteúdo (na tela) | SFX / Música |
 |---|:---:|---|---|
-| 1 | 00:00–00:10 | Abertura + rastros; placa do parque | Ambiente de rodovia |
+| 1 | 00:00–00:10 | Abertura| Ambiente de rodovia |
 | 2 | 00:10–00:20 | Problema + meta (cartela breve/ícones) | Carros; buzina leve |
 | 3 | 00:20–00:34 | Ideia + maquete (sensor + ecoduto) | Trilha entra suave |
-| 4 | 00:34–00:42 | Teste rápido (ajuste de sensibilidade) | *Beep* do sensor |
+| 4 | 00:34–00:42 | Teste rápido (ajuste de sensibilidade) | *Sinal* do sensor passaro |
 | 5 | 00:42–00:56 | Conflito respeitoso (trânsito reduz) | Buzina curta |
 | 6 | 00:56–01:04 | Guiando à passarela (cerca-guia) | Trilha sobe leve |
 | 7 | 01:04–01:32 | **Clímax: travessia** (vermelho; animais passam) | semáforo |
 | 8 | 01:32–01:39 | Alívio (verde; fluxo retoma) | Sinal verde |
-| 9 | 01:39–01:49 | Resultados (placar atualiza número) | “Click” do placar |
+| 9 | 01:39–01:49 | Resultados (placar atualiza texto Zé) | Placar |
 |10 | 01:49–01:53 | Fecho (cartela final) | Fanfarra curta |
 
 > Storyboard com thumbs: **[[Storyboard]]**.  
