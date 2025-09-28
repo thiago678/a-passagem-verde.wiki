@@ -68,5 +68,4 @@ SemaforoFauna.verde()
 
 ## Organização de pastas
 - `alice/` (projeto .a3p)  
-- `docs/images/` (thumbnails `cena01.png` … `cena10.png`)  
 - `uml/` (diagramas exportados ou o próprio `.md`)
