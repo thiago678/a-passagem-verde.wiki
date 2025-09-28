@@ -1,4 +1,4 @@
-# Storyboard — Corte A (3:00)
+# Storyboard — Corte A (1:53)
 
 > **ODS:** Principal **ODS 15 (Vida Terrestre)**; conexões **ODS 9** e **ODS 11**.
 
