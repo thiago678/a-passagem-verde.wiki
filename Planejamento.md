@@ -19,7 +19,7 @@
 | D9 | Acessibilidade | legendas, volume ok, contraste, sem picos | Arte & Som Thiago |
 | D10 | UML + Wiki | páginas **Design OO (UML)** e **Implementação no Alice** | Documentação Thiago|
 | D11 | Gravação do Vídeo (3–5 min) | cortes do Alice + narração | Documentação Thiago |
-| D12 | Revisão final | checagem edital, tempo 3:00, links, changelog | Thiago e Lorenzo |
+| D12 | Revisão final | checagem edital, tempo 1.53, links, changelog | Thiago e Lorenzo |
 
 ### Cronograma (texto)
 
