@@ -28,8 +28,6 @@
 ## Áudio (SFX e Música)
 
 ### SFX — buzinas (Pixabay)
-> Observação: cite **cada arquivo individualmente** (não use a URL de busca).
-> Página de busca usada para selecionar os SFX: <https://pixabay.com/pt/sound-effects/search/buzina/> (não citar como referência do item).
 
 - **[Título exato do SFX #1] — [Autor/Usuário].** Pixabay. **Licença:** Pixabay Content License (uso livre; atribuição não obrigatória; vedada revenda/redistribuição isolada).  
   Disponível em: <[URL exata do item]>. **Acesso em:** 28 set. 2025.
