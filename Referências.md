@@ -16,7 +16,6 @@
 - **Federal Highway Administration (FHWA).** *Wildlife Crossing Structures Handbook: Design and Evaluation Considerations.* 2011. (Guia clássico sobre passagens de fauna).  
 - **IENE – Infra Eco Network Europe.** *Wildlife and Traffic: A European Handbook for Identifying Conflicts and Designing Solutions.* (Manual de referência em mitigação de impactos viários).
 
-> Observação: quando tiverem os **PDFs específicos** usados no trabalho, adicionem os links diretos e a data de acesso.
 
 ## Acessibilidade
 - **W3C.** *Web Content Accessibility Guidelines (WCAG) 2.1.* Disponível em: <https://www.w3.org/TR/WCAG21/>. Acesso em: **26 set. 2025**.  
@@ -30,7 +29,7 @@
 ### SFX — buzinas (Pixabay)
 
 - **[Título exato do SFX #1] — [Autor/Usuário].** Pixabay. **Licença:** Pixabay Content License (uso livre; atribuição não obrigatória; vedada revenda/redistribuição isolada).  
-  Disponível em: <[[[URL exata do item]](https://pixabay.com/pt/sound-effects/search/buzina%20/)](https://pixabay.com/pt/sound-effects/car-horns-153261/)>. **Acesso em:** 28 set. 2025.
+  Disponível em: <[[URL exata do item]](https://pixabay.com/pt/sound-effects/car-horns-153261/)>. **Acesso em:** 28 set. 2025.
 
 - **[Título exato do SFX #2] — [Autor/Usuário].** Pixabay. **Licença:** Pixabay Content License.  
   Disponível em: <[URL exata do item]>. **Acesso em:** 28 set. 2025.
