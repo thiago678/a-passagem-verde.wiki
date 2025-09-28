@@ -1,4 +1,3 @@
-# Vídeo (Roteiro)
 
 > **Duração final:** **1:53** — versão (visual + SFX + trilha).
 
