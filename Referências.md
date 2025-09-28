@@ -38,7 +38,7 @@
 ### Trilha/Música
 
 - **[We are the champions remastered 2011] — [Queen].** [Plataforma: YouTube Audio Library / Pixabay Music / Free Music Archive]. **Licença:** [CC BY 4.0 / CC0 / YT Audio Library / outro — conforme a página].  
-  Disponível em: <https://archive.org/details/wearethechampionsremastered2011>. **Acesso em:** 26 set. 2025.
+  Disponível em: <[[URL exata do item]](https://archive.org/details/wearethechampionsremastered2011)>. **Acesso em:** 26 set. 2025.
 
 #### Notas de licença rápidas
 - **Pixabay Content License:** uso gratuito (comercial e não comercial), **atribuição opcional**, proibido revender/redistribuir o arquivo isolado.  
