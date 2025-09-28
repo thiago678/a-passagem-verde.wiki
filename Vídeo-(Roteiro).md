@@ -42,5 +42,5 @@ Mais em **[[Acessibilidade & Ética]]**.
 ---
 
 ## Materiais
-- Thumbs (SVG): `docs/images/cena01.svg` … `cena10.svg`.  
+- Thumbs (SVG): `images/cena01.svg` … `cena10.svg`.  
 - SFX/Música: ver **[[Referências]]**.
