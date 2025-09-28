@@ -76,5 +76,5 @@ SemaforoFauna.verde()
 - **Polimorfismo:** O mesmo método (`andar`) foi usado por diferentes objetos, mas com ações diferentes, dependendo do tipo de objeto.  
 - **Modularização:** A animação foi dividida em partes (módulos) com funções específicas, como travessia da ponte ou fala do alienígena, facilitando a organização.  
 - **Concorrência:** Alguns objetos realizaram ações ao mesmo tempo, como carros andando juntos ou animais mudando de cor simultaneamente.  
-- **Persistência de Estado:** As mudanças feitas nos objetos (como cor ou posição) foram mantidas até o final da animação.  
+- **Persistência de Estado:** As mudanças feitas nos objetos (como a velocidade constante dos carros) foram mantidas até o final da animação.  
 
