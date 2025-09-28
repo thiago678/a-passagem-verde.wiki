@@ -39,7 +39,7 @@
 - **Persistência:** `EstadoParque` é lido pelo `UIPlacar` em várias cenas.
 
 ## Polimorfismo (exemplos práticos)
-- `Veiculo.frear()` → **Carro** reduz rápido; **Caminhao** usa easing e distância maior.  
+- `Veiculo.andar()` → **Carro** Anda devagar; **Caminhao e carros** usa easing e distância maior.  
 - `Animal.reagirAAlerta()` → tamanduá aguarda; jaguatirica avança cauta; tatu faz pausa.  
 - `Character.falar()` → tempos/entonações diferentes.
 
