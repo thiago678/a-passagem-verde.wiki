@@ -27,7 +27,7 @@
 - **Diversidade visível** (tons de pele, corpos, idades; recursos de acessibilidade).
 - Linguagem **respeitosa**; conflitos tratados com empatia.
 - **Animais**: não mostrar atropelamentos; foco em **prevenção** e cooperação.
-- **Créditos** de músicas/imagens; respeite licenças.
+- **Créditos** de músicas/imagens; respeita licenças.
 
 ## 6) Interface no Alice (prática)
 - Placar e textos com **alto contraste**; margens generosas.
