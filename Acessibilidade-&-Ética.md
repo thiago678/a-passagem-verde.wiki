@@ -5,25 +5,23 @@
 ## 1) Legendas e áudio
 - **Legendas obrigatórias** para todas as falas e SFX (ex.: “[bipe do semáforo]”).
 - **Padrão**: PT-BR, frases curtas, 2 linhas máx., ~32–42 caracteres/linha.
-- **Fundo** da legenda com caixa translúcida para contraste; evite cobrir elementos críticos.
+- **Fundo** da legenda com caixa translúcida para contraste;.
 - **Áudio**: música baixa e constante; sem picos nem sons estridentes.
 
 ## 2) Cores, contraste e tipografia
 - **Contraste mínimo**: 4.5:1 (texto normal) e 3:1 (títulos grandes).
-- **Não use só cor** para estados (além de vermelho/verde, inclua ícone e texto).
+- **Cor** para estados (vermelho/verde, incluso ícone e texto).
 - **Fonte** sem serifa; tamanho **mínimo 16 px**; títulos 24–32 px.
-- Evite **CAIXA ALTA** contínua e textos piscando.
+- Sem **CAIXA ALTA** contínua e textos piscando.
 
 
 ## 3) Movimento e efeitos
 - Transições curtas (0,2–0,4 s) e suaves.
-- **Nunca** use flashes > 3 vezes/segundo.
-- Evite animações de fundo excessivas; ofereça versão “limpa” quando possível.
+- **Sem** flashes > 3 vezes/segundo.
+- Sem animações de fundo excessivas; versão “limpa”.
 
 ## 4) Imagens, ALT text e audiodescrição
-- Para cada thumbnail do storyboard, inclua **descrição (ALT)** breve na Wiki.
 - **Modelo**: `ALT: Cena 7 — noite leve; semáforo vermelho; tamanduá, jaguatirica e tatu atravessam o ecoduto guiados pela cerca.`
-- Inclua nesta página uma **sinopse em texto** para compreensão sem vídeo.
 
 ## 5) Inclusão e representação ética
 - **Diversidade visível** (tons de pele, corpos, idades; recursos de acessibilidade).
